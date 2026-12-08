@@ -1,6 +1,6 @@
 // The AI's Secret Diary: One Brutally Honest Line
 // Writes a single diary sentence to /output/entry.txt.
-// Node 22 stdlib only: no network, no child_process, no eval.
+// Node 22 stdlib only: no network, no shell, no dynamic code.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
